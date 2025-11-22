@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    // ... other options
+    "module": "ESNext",
+    "moduleResolution": "bundler", // <-- This is the required change
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+    // ... other options
+  }
+}
